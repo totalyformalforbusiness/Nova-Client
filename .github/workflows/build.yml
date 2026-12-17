@@ -16,12 +16,12 @@ jobs:
           distribution: temurin
           java-version: 21
 
+      # Installs Gradle itself, so no gradlew / wrapper files are needed in the repo.
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.12
 
       - name: Build
-        working-directory: nova-client
         run: gradle build --no-daemon
 
       - name: Upload jar
@@ -29,5 +29,5 @@ jobs:
         with:
           name: nova-client
           path: |
-            nova-client/build/libs/*.jar
-            !nova-client/build/libs/*-sources.jar
+            build/libs/*.jar
+            !build/libs/*-sources.jar
