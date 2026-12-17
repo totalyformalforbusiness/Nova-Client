@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "nova",
+  "version": "${version}",
+  "name": "Nova Client",
+  "description": "Nova Client: sus chunk analysis, with ClickGUI, ESP and fullbright to come.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.nova.client.NovaClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.4",
+    "java": ">=21"
+  }
+}
